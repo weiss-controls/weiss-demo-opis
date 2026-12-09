@@ -103,7 +103,7 @@
       "alias": "",
       "x": -80,
       "y": -86,
-      "width": 75,
+      "width": 76,
       "height": 22,
       "borderColor": "#000000",
       "borderStyle": "none",
@@ -163,9 +163,9 @@
     "widgetName": "BitIndicator",
     "properties": {
       "alias": "",
-      "x": 8,
+      "x": 6,
       "y": -86,
-      "width": 76,
+      "width": 78,
       "height": 22,
       "borderColor": "#000000",
       "borderStyle": "none",
@@ -369,7 +369,7 @@
       "textHAlign": "center",
       "textVAlign": "middle",
       "fontBold": false,
-      "textColor": "#000000",
+      "textColor": "rgba(255, 255, 255, 1)",
       "fontItalic": false,
       "fontUnderlined": false,
       "pvName": "$(P)$(M).STOP",
@@ -401,10 +401,12 @@
       "textColor": "#000000",
       "fontItalic": false,
       "fontUnderlined": false,
-      "displayPath": "",
-      "target": "",
-      "disabled": true,
-      "macros": {}
+      "displayPath": "_assets/motor-expert.opi.json",
+      "target": "New tab",
+      "disabled": false,
+      "macros": {
+        "$(R)": "$(M)"
+      }
     }
   }
 ]

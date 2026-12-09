@@ -261,14 +261,14 @@
       "y": -120,
       "width": 115,
       "height": 50,
-      "borderColor": "#000000",
-      "borderStyle": "none",
-      "borderWidth": 1,
+      "borderColor": "rgba(92, 108, 95, 1)",
+      "borderStyle": "solid",
+      "borderWidth": 2,
       "visible": true,
       "tooltip": "$(pvname)",
       "alarmBorder": true,
       "onColor": "#00ac25",
-      "offColor": "#ac0000",
+      "offColor": "rgba(120, 139, 123, 1)",
       "square": false,
       "fixedProportion": true,
       "pvName": "$(P)bi02",
@@ -695,20 +695,26 @@
           "label": "Motor 1",
           "displayPath": "../_assets/motor-template.opi.json",
           "macros": {
-            "$(P)": "demo:",
             "$(M)": "Mtr1"
           }
         },
         {
           "label": "Motor 2",
-          "displayPath": "../_assets/motor-template.opi.json",
+          "displayPath": "_assets/motor-template.opi.json",
           "macros": {
-            "$(P)": "demo:",
             "$(M)": "Mtr2"
+          }
+        },
+        {
+          "label": "Motor 3",
+          "displayPath": "_assets/motor-template.opi.json",
+          "macros": {
+            "$(M)": "Mtr3"
           }
         }
       ],
       "tabOrientation": "horizontal",
+      "embedScaling": true,
       "activeTabColor": "#023e7d"
     }
   },
@@ -726,7 +732,8 @@
       "macros": {
         "$(P)": "demo:",
         "$(M)": "Mtr2"
-      }
+      },
+      "embedScaling": true
     }
   },
   {
@@ -961,7 +968,7 @@
       "label": "Area Detector",
       "alias": "",
       "x": 245,
-      "y": 0,
+      "y": -15,
       "width": 125,
       "height": 40,
       "backgroundColor": "#023e7d",
@@ -980,7 +987,7 @@
       "fontItalic": false,
       "fontUnderlined": false,
       "displayPath": "Example5/ADSim.opi.json",
-      "target": "",
+      "target": "New tab",
       "disabled": false,
       "macros": {
         "$(P)": "demo:"
@@ -994,7 +1001,7 @@
       "x": 270,
       "y": -310,
       "width": 100,
-      "height": 110,
+      "height": 125,
       "backgroundColor": "transparent",
       "borderColor": "#000000",
       "borderStyle": "none",
@@ -1204,5 +1211,37 @@
         }
       }
     ]
+  },
+  {
+    "widgetName": "Switch",
+    "properties": {
+      "label": "Switch",
+      "alias": "Switch 1",
+      "x": -50,
+      "y": -335,
+      "width": 100,
+      "height": 40,
+      "backgroundColor": "transparent",
+      "borderColor": "#000000",
+      "borderStyle": "none",
+      "borderWidth": 1,
+      "borderRadius": 2,
+      "visible": true,
+      "tooltip": "$(pvname) - $(pvdesc)",
+      "alarmBorder": true,
+      "pvName": "demo:bo01",
+      "disabled": false,
+      "labelPlcmnt": "end",
+      "onColor": "#00ac25",
+      "offColor": "#5c6c5f",
+      "fontFamily": "sans-serif",
+      "fontSize": 14,
+      "textHAlign": "left",
+      "textVAlign": "middle",
+      "fontBold": false,
+      "textColor": "#000000",
+      "fontItalic": false,
+      "fontUnderlined": false
+    }
   }
 ]
